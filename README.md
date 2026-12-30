@@ -20,4 +20,4 @@ Google Stitch (RupeeClear design system) -> exported to Google AI Studio (app: I
 Title/meta/keywords/robots, canonical to the pages.dev URL, Open Graph + Twitter cards, WebApplication + FAQPage JSON-LD, single H1, `robots.txt`, `sitemap.xml`.
 
 ## Adsterra rules (slots only)
-Labeled Advertisement placeholders only (728x90, 300x250, in-content) in `index.html` (`data-ad-slot`). No real ad code yet. After Adsterra approval, paste code only inside those slots. No popunder, sticky, fake buttons, incentivized clicks, or ads overlapping controls. Keep slots spaced from calculator controls.
+Labeled Advertisement placeholders only (728x90, 300x250, in-content) in `index.html` (`data-ad-slot`). Live 300x250 ad code and premium gold/navy logo/favicon enabled; Cloudflare auto-deploy connected. After Adsterra approval, paste code only inside those slots. No popunder, sticky, fake buttons, incentivized clicks, or ads overlapping controls. Keep slots spaced from calculator controls.
